@@ -530,7 +530,7 @@
               <div class="field" data-field="authorPct" style="margin:0;">
                 <label class="field-label" for="authorPct">저작자 <span class="req">*</span></label>
                 <div class="affix">
-                  <input class="input" id="authorPct" name="authorPct" type="text" inputmode="decimal" maxlength="6" placeholder="예: 70" autocomplete="off">
+                  <input class="input" id="authorPct" name="authorPct" type="text" value="50" readonly tabindex="-1" style="background:#F0F5F6;color:#0F4C5C;font-weight:700;cursor:default;" aria-readonly="true">
                   <span class="unit">%</span>
                 </div>
                 <p class="field-err" aria-live="polite"></p>
@@ -538,13 +538,13 @@
               <div class="field" data-field="publisherPct" style="margin:0;">
                 <label class="field-label" for="publisherPct">출판사 <span class="req">*</span></label>
                 <div class="affix">
-                  <input class="input" id="publisherPct" name="publisherPct" type="text" inputmode="decimal" maxlength="6" placeholder="예: 30" autocomplete="off">
+                  <input class="input" id="publisherPct" name="publisherPct" type="text" value="50" readonly tabindex="-1" style="background:#F0F5F6;color:#0F4C5C;font-weight:700;cursor:default;" aria-readonly="true">
                   <span class="unit">%</span>
                 </div>
                 <p class="field-err" aria-live="polite"></p>
               </div>
               <p class="field-err" aria-live="polite" style="grid-column:1 / -1;"></p>
-              <p class="hint">두 비율의 합은 100%가 되어야 합니다. (한쪽을 입력하면 다른 쪽은 자동으로 채워집니다)</p>
+              <p class="hint">플랫폼 수수료·인쇄비 등을 제외한 실제 입금액 기준으로 <strong>저작자 50% : 출판사 50%</strong>가 고정 적용됩니다.</p>
             </div>
 
             <div class="split one field" data-field="royaltyPrice" id="royaltyPrice" hidden>
